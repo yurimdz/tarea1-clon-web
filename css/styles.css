@@ -369,3 +369,26 @@ body {
     font-size: 12px;
     letter-spacing: 0.5px;
 }
+
+.grid-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain; 
+    display: block;
+    background-color: #fff; /
+}
+
+.step-img-wrap {
+    position: relative;
+    overflow: hidden;
+    height: 250px;
+    background-color: #fff;
+    border: 1px solid var(--border-light);
+}
+
+.step-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
