@@ -10,17 +10,12 @@
     --border-light: #eeeeee;
 }
 
-/* --- RESET --- */
 * { margin: 0; padding: 0; box-sizing: border-box; }
 
 body {
     font-family: 'Montserrat', sans-serif;
     color: var(--text-dark);
 }
-
-/* ============================================
-   HEADER
-   ============================================ */
 
 .announcement-bar {
     background: var(--black);
@@ -94,6 +89,10 @@ body {
     padding: 22px 20px;
 }
 
+/* COMENTARIO DE ESPECIFICIDAD: 
+   Uso el selector compuesto ".hero-card .content h2" para asegurar que los títulos 
+   de los banners tengan prioridad sobre cualquier estilo general de h2 en la cascada. */
+
 .hero-card .content h2 {
     font-family: 'Playfair Display', serif;
     font-size: 20px;
@@ -114,7 +113,6 @@ body {
     opacity: 0.5;
 }
 
-/* Selector de clase: fondo específico por tipo de banner */
 .spf .content    { background: var(--beige); }
 .new-in .content { background: var(--gray); }
 .hair .content   { background: var(--pink); }
